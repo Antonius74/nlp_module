@@ -1,0 +1,7 @@
+Model,Test Words,Cosine Similarity
+word2vec_recipes.model,stir / whisk,0.7008589506149292
+word2vec_recipes.model,cream / milk,0.6406958103179932
+word2vec_recipes.model,cake / muffin,0.38394707441329956
+word2vec_recipes.model,jam / jelly,0.6556862592697144
+word2vec_recipes.model,reserve / save,0.51717609167099
+word2vec_recipes.model,bake / cook,0.5050356388092041

@@ -1,0 +1,7 @@
+Model,Test Words,Cosine Similarity
+/Users/antoniolatela/Documents/nlp_w2/w2/word2vec_recipes_v2.model,"('stir', 'whisk')",0.7457379698753357
+/Users/antoniolatela/Documents/nlp_w2/w2/word2vec_recipes_v2.model,"('cream', 'milk')",0.8484923839569092
+/Users/antoniolatela/Documents/nlp_w2/w2/word2vec_recipes_v2.model,"('cake', 'muffin')",0.529150128364563
+/Users/antoniolatela/Documents/nlp_w2/w2/word2vec_recipes_v2.model,"('jam', 'jelly')",0.7036387920379639
+/Users/antoniolatela/Documents/nlp_w2/w2/word2vec_recipes_v2.model,"('reserve', 'save')",0.879773736000061
+/Users/antoniolatela/Documents/nlp_w2/w2/word2vec_recipes_v2.model,"('bake', 'cook')",0.6402660012245178
